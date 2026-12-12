@@ -1,2 +1,26 @@
 button>Ativar AutoFarm</button>`
 <button>Desativar AutoFarm</button>
+<script>
+  const statusBox = document.getElementById('status');
+const message = document.getElementById('message');
+const start = document.getElementById('start');
+const stop = document.getElementById('stop');
+
+start.addEventListener('click', () => {
+  statusBox.textContent = 'PAINEL ATIVADO';
+  statusBox.className = 'status on';
+  message.textContent = 'Interface ligada. Nenhuma ação é executada no jogo.';
+  start.disabled = true;
+  stop.disabled = false;
+});
+
+stop.addEventListener('click', () => {
+  statusBox.textContent = 'DESATIVADO';
+  statusBox.className = 'status off';
+  message.textContent = 'Painel desligado.';
+  start.disabled = false;
+  stop.disabled = true;
+});
+<script>
+
+
